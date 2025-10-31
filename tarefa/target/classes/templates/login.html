@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autenticação de Login</title>
+    <style>
+        /* === RESET E BASE === */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e0f7e9, #c8e6c9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* === CONTAINER DO FORM === */
+        form {
+            background-color: #fff;
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 360px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        form:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2e7d32;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        h1 small {
+            font-size: 14px;
+            color: #666;
+            font-weight: normal;
+        }
+
+        /* === LABELS E INPUTS === */
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: #444;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 15px;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        input[type="text"]:focus,
+        input[type="password"]:focus {
+            border-color: #4CAF50;
+            box-shadow: 0 0 6px rgba(76, 175, 80, 0.4);
+            outline: none;
+        }
+
+        /* === BOTÃO === */
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background-color: #4CAF50;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #43a047;
+            transform: scale(1.03);
+        }
+
+        /* === RESPONSIVIDADE === */
+        @media (max-width: 480px) {
+            form {
+                padding: 30px 20px;
+                width: 90%;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+
+            h1 small {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<form action="/login" method="post">
+    <h1>Login <br><small>(preencha todos os campos)</small></h1>
+
+    <label for="usuario">Usuário</label>
+    <input type="text" name="usuario" id="usuario" required placeholder="Digite seu usuário">
+
+    <label for="senha">Senha</label>
+    <input type="password" name="senha" id="senha" required placeholder="Digite sua senha">
+
+    <button type="submit">Entrar</button>
+</form>
+
+</body>
+</html>
